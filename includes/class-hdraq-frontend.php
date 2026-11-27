@@ -15,8 +15,7 @@ if (!defined('ABSPATH')) {
  *   - render_quote_view()/handle_accept_submission() below require the quote's own
  *     unguessable token (HDRAQ_Repository::find_by_token()) to be presented in the
  *     request -- there is no view or accept path here that accepts a plain numeric
- *     quote id from the customer side. This is the direct fix for CVE-2026-84238
- *     (CWE-862, Missing Authorization) in a competing "Request a Quote" plugin.
+ *     quote id from the customer side (CWE-862, Missing Authorization).
  */
 final class HDRAQ_Frontend
 {

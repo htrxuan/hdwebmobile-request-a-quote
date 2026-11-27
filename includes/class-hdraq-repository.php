@@ -7,9 +7,8 @@ if (!defined('ABSPATH')) {
 }
 
 /**
- * Closes CVE-2026-84238 (CWE-862, Missing Authorization, CVSS 9.8) in a competing
- * "Request a Quote" plugin, where quote-management endpoints could be reached by an
- * unauthenticated visitor with no ownership or capability check at all -- letting an
+ * Guards against missing authorization (CWE-862) on quote management: quote endpoints
+ * reachable by an unauthenticated visitor with no ownership or capability check would let an
  * attacker view or manipulate any customer's quoted pricing.
  *
  * This class enforces the fix structurally rather than as a bolted-on check:

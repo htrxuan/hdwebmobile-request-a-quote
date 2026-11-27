@@ -10,9 +10,7 @@ if (!defined('ABSPATH')) {
  * handle_respond() is the one place quoted_price/admin_note/status ever get written,
  * and it explicitly checks current_user_can('manage_woocommerce') plus a nonce before
  * touching anything -- not relying on the hub menu simply being hidden from lower-role
- * users, which is exactly the check a competing plugin's vulnerable handler omitted
- * (CVE-2026-84238). See class-hdraq-repository.php's class docblock for the full
- * picture of how this plugin closes that vulnerability class by construction.
+ * users. See class-hdraq-repository.php's class docblock for the full picture.
  */
 class HDRAQ_Admin
 {
